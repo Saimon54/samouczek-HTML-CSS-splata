@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Background">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość background w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość background w CSS</h1>
+
+            <p>
+                Właściwość background służy do definiowania tła elementów HTML.
+                Pozwala ustawiać kolory, obrazy, ich pozycję, sposób powtarzania oraz wiele innych parametrów związanych z wyglądem tła.
+                Jest jedną z najczęściej wykorzystywanych właściwości podczas projektowania stron internetowych.
+            </p>
+
+        </div>
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>background-color</h2>
+
+                <p>
+                    Określa kolor tła elementu. Może wykorzystywać nazwy kolorów, zapis HEX, RGB, RGBA, HSL lub HSLA.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-image</h2>
+
+                <p>
+                    Pozwala ustawić obraz jako tło elementu. Możliwe jest również użycie gradientów.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-repeat</h2>
+
+                <p>
+                    Określa czy oraz w jaki sposób obraz tła ma być powielany wewnątrz elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-position</h2>
+
+                <p>
+                    Umożliwia określenie położenia obrazu tła względem elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-size</h2>
+
+                <p>
+                    Pozwala kontrolować rozmiar obrazu tła oraz sposób jego skalowania.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-attachment</h2>
+
+                <p>
+                    Określa czy tło ma przewijać się razem ze stroną czy pozostać nieruchome.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-origin</h2>
+
+                <p>
+                    Definiuje obszar od którego rozpoczyna się wyświetlanie obrazu tła.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>background-clip</h2>
+
+                <p>
+                    Określa do jakiego obszaru elementu może zostać przycięte tło.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia background</h2>
+
+<pre>
+/* kolor */
+
+.box{
+
+    background-color: red;
+}
+
+
+
+/* obraz */
+
+.box{
+
+    background-image: url("img.jpg");
+}
+
+
+
+/* rozmiar */
+
+.box{
+
+    background-size: cover;
+}
+
+
+
+/* pozycja */
+
+.box{
+
+    background-position: center;
+}
+
+
+
+/* pełny zapis */
+
+.box{
+
+    background: #ffffff
+    url("img.jpg")
+    no-repeat
+    center center / cover;
+}
+</pre>
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

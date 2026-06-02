@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, CSS, HTML Forms">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Formularze w HTML 5</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Formularze w HTML 5</h1>
+
+            <p>
+                Formularze w HTML służą do przesyłania danych wprowadzanych przez użytkownika. 
+                Dzięki nim możliwe jest tworzenie systemów logowania, formularzy kontaktowych, rejestracji kont oraz wyszukiwarek. 
+                Formularze składają się z różnych elementów takich jak pola tekstowe, przyciski, pola wyboru czy listy rozwijane.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Znacznik form</h2>
+
+                <p>
+                    Znacznik <strong>form</strong> odpowiada za utworzenie formularza. 
+                    Wszystkie pola formularza powinny znajdować się wewnątrz tego znacznika.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2><a href="input_button.html" style="color: inherit;" id="inside-link" >Znacznik input</a></h2>
+
+                <p>
+                    Znacznik <strong>input</strong> tworzy pola służące do wprowadzania danych. 
+                    Typ pola określany jest przy pomocy atrybutu type.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik label</h2>
+
+                <p>
+                    Znacznik <strong>label</strong> służy do opisywania pól formularza. 
+                    Dzięki niemu użytkownik wie jakie dane powinien wpisać do konkretnego pola.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik textarea</h2>
+
+                <p>
+                    Znacznik <strong>textarea</strong> umożliwia wprowadzanie większej ilości tekstu. 
+                    Najczęściej wykorzystywany jest w formularzach kontaktowych oraz sekcjach komentarzy.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="form-example">
+
+            <h2>Przykładowy formularz</h2>
+
+            <form>
+
+                <label for="name">Imię:</label>
+                <input type="text" id="name" placeholder="Podaj imię">
+
+
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Podaj email">
+
+
+
+                <label for="message">Wiadomość:</label>
+                <textarea id="message" placeholder="Wpisz wiadomość"></textarea>
+
+
+
+                <button type="submit">Wyślij</button>
+
+            </form>
+
+        </div>
+
+
+
+<div class="code-example">
+
+    <h2>Kod w HTML dla powyższego formularza</h2>
+
+<pre>
+&lt;form&gt;
+
+    &lt;label for="name"&gt;Imię:&lt;/label&gt;
+    &lt;input type="text" id="name" placeholder="Podaj imię"&gt;
+
+
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" placeholder="Podaj email"&gt;
+
+
+
+    &lt;label for="message"&gt;Wiadomość:&lt;/label&gt;
+    &lt;textarea id="message" placeholder="Wpisz wiadomość"&gt;
+    &lt;/textarea&gt;
+
+
+    
+    &lt;button type="submit"&gt;
+        Wyślij
+    &lt;/button&gt;
+
+&lt;/form&gt;
+</pre>
+
+</div>
+
+    </section>
+
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

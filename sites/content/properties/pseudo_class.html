@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Pseudoklasy CSS">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pseudoklasy w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Pseudoklasy w CSS</h1>
+
+            <p>
+                Pseudoklasy w CSS pozwalają stylować elementy znajdujące się w określonym stanie lub położeniu. 
+                Dzięki nim możliwe jest reagowanie na działania użytkownika, takie jak najechanie kursorem, kliknięcie lub zaznaczenie elementu.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>:hover</h2>
+
+                <p>
+                    Pseudoklasa hover aktywuje style po najechaniu kursorem myszy na element.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:active</h2>
+
+                <p>
+                    Pseudoklasa active działa podczas kliknięcia elementu przez użytkownika.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:visited</h2>
+
+                <p>
+                    Pseudoklasa visited styluje linki, które zostały już wcześniej odwiedzone.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:focus</h2>
+
+                <p>
+                    Pseudoklasa focus aktywuje style dla elementu aktualnie zaznaczonego przez użytkownika.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:first-child</h2>
+
+                <p>
+                    Pseudoklasa first-child wybiera pierwszy element znajdujący się wewnątrz rodzica.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:last-child</h2>
+
+                <p>
+                    Pseudoklasa last-child wybiera ostatni element znajdujący się wewnątrz rodzica.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:nth-child()</h2>
+
+                <p>
+                    Pseudoklasa nth-child pozwala wybierać elementy według ich pozycji wewnątrz rodzica.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>:checked</h2>
+
+                <p>
+                    Pseudoklasa checked styluje zaznaczone pola typu checkbox lub radio.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="code-example">
+
+            <h2>Wykorzystanie</h2>
+
+<pre>
+/* hover */
+
+button:hover{
+
+    background-color: red;
+}
+
+
+
+/* active */
+
+button:active{
+
+    transform: scale(0.95);
+}
+
+
+
+/* visited */
+
+a:visited{
+
+    color: purple;
+}
+
+
+
+/* focus */
+
+input:focus{
+
+    border: 2px solid blue;
+}
+
+
+
+/* first-child */
+
+li:first-child{
+
+    color: red;
+}
+
+
+
+/* last-child */
+
+li:last-child{
+
+    color: green;
+}
+
+
+
+/* nth-child */
+
+li:nth-child(2){
+
+    background-color: yellow;
+}
+
+
+
+/* checked */
+
+input:checked{
+
+    width: 20px;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

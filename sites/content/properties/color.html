@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Color, Kolory">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość color w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość color w CSS</h1>
+
+            <p>
+                Właściwość color odpowiada za kolor tekstu wyświetlanego na stronie internetowej.
+                Jest jedną z najczęściej wykorzystywanych właściwości CSS i pozwala poprawić czytelność oraz estetykę witryny.
+                Kolory mogą być definiowane na kilka różnych sposobów.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Nazwy kolorów</h2>
+
+                <p>
+                    CSS obsługuje wiele gotowych nazw kolorów, takich jak red, blue, green, black czy white.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>HEX</h2>
+
+                <p>
+                    Zapis szesnastkowy rozpoczynający się znakiem #. Każda para znaków określa ilość koloru czerwonego, zielonego oraz niebieskiego.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>RGB</h2>
+
+                <p>
+                    Model kolorów oparty na składowych Red, Green oraz Blue. Każda z nich przyjmuje wartości od 0 do 255.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>RGBA</h2>
+
+                <p>
+                    Rozszerzenie modelu RGB o kanał alfa odpowiadający za przezroczystość koloru.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>HSL</h2>
+
+                <p>
+                    Model kolorów wykorzystujący odcień, nasycenie oraz jasność.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>HSLA</h2>
+
+                <p>
+                    Rozszerzenie modelu HSL o kanał przezroczystości.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>inherit</h2>
+
+                <p>
+                    Powoduje odziedziczenie koloru po elemencie nadrzędnym.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>transparent</h2>
+
+                <p>
+                    Ustawia całkowicie przezroczysty kolor.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Sposoby definiowania kolorów</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Format</th>
+                    <th>Przykład</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>Nazwa</td>
+                    <td>red</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>HEX</td>
+                    <td>#ff0000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>RGB</td>
+                    <td>rgb(255,0,0)</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>RGBA</td>
+                    <td>rgba(255,0,0,0.5)</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>HSL</td>
+                    <td>hsl(0,100%,50%)</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>HSLA</td>
+                    <td>hsla(0,100%,50%,0.5)</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Wykorzsytanie w kodzie</h2>
+
+<pre>
+/* nazwa koloru */
+
+p{
+
+    color: red;
+}
+
+
+
+/* HEX */
+
+p{
+
+    color: #ff0000;
+}
+
+
+
+/* RGB */
+
+p{
+
+    color: rgb(255,0,0);
+}
+
+
+
+/* RGBA */
+
+p{
+
+    color: rgba(255,0,0,0.5);
+}
+
+
+
+/* HSL */
+
+p{
+
+    color: hsl(0,100%,50%);
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

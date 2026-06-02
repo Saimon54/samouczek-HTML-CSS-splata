@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Select, Option, Optgroup">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lista rozwijana w HTML 5</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Lista rozwijana w HTML 5</h1>
+
+            <p>
+                Znacznik select służy do tworzenia list rozwijanych umożliwiających wybór jednej lub wielu opcji.
+                Jest często wykorzystywany w <a href="../../content/tags/forms.html" id="inside-link">formularzach</a> podczas wyboru kraju, miasta, kategorii produktu lub innych danych posiadających określony zestaw wartości.
+                Elementami listy rozwijanej są znaczniki option, które mogą być dodatkowo grupowane przy pomocy znacznika optgroup.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Znacznik select</h2>
+
+                <p>
+                    Tworzy listę rozwijaną zawierającą dostępne opcje wyboru.
+                    Wybrane przez użytkownika dane mogą zostać przesłane wraz z formularzem.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik option</h2>
+
+                <p>
+                    Reprezentuje pojedynczą pozycję znajdującą się wewnątrz listy rozwijanej.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik optgroup</h2>
+
+                <p>
+                    Pozwala grupować powiązane ze sobą opcje w obrębie jednej listy rozwijanej.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Najważniejsze atrybuty</h2>
+
+            <table>
+
+                <tr><th>Atrybut</th><th>Przeznaczenie</th></tr>
+
+                <tr><td>name</td><td>Nazwa pola formularza</td></tr>
+
+                <tr><td>value</td><td>Wartość opcji</td></tr>
+
+                <tr><td>selected</td><td>Domyślnie wybrana opcja</td></tr>
+
+                <tr><td>multiple</td><td>Wybór wielu opcji</td></tr>
+
+                <tr><td>size</td><td>Liczba widocznych elementów</td></tr>
+
+                <tr><td>disabled</td><td>Wyłączenie opcji lub listy</td></tr>
+
+                <tr><td>label</td><td>Nazwa grupy optgroup</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Podstawowa lista rozwijana</h2>
+
+<pre>
+&lt;select name="kraj"&gt;
+
+    &lt;option value="pl"&gt;Polska&lt;/option&gt;
+
+    &lt;option value="de"&gt;Niemcy&lt;/option&gt;
+
+    &lt;option value="fr"&gt;Francja&lt;/option&gt;
+
+&lt;/select&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Domyślnie wybrana opcja</h2>
+
+<pre>
+&lt;select name="jezyk"&gt;
+
+    &lt;option value="html"&gt;HTML&lt;/option&gt;
+
+    &lt;option value="css" selected&gt;CSS&lt;/option&gt;
+
+    &lt;option value="js"&gt;JavaScript&lt;/option&gt;
+
+&lt;/select&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Grupowanie opcji</h2>
+
+<pre>
+&lt;select name="samochod"&gt;
+
+    &lt;optgroup label="Niemieckie"&gt;
+
+        &lt;option&gt;BMW&lt;/option&gt;
+
+        &lt;option&gt;Audi&lt;/option&gt;
+
+    &lt;/optgroup&gt;
+
+    &lt;optgroup label="Japońskie"&gt;
+
+        &lt;option&gt;Toyota&lt;/option&gt;
+
+        &lt;option&gt;Honda&lt;/option&gt;
+
+    &lt;/optgroup&gt;
+
+&lt;/select&gt;
+</pre>
+
+        </div>
+
+
+
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

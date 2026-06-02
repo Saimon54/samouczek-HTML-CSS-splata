@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Position, Pozycjonowanie">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość position w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość position w CSS</h1>
+
+            <p>
+                Właściwość position odpowiada za sposób pozycjonowania elementów na stronie internetowej.
+                Pozwala określić jak ma zachowywać się pozycjonowany element.
+            </p>
+
+        </div>
+
+
+
+
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>static</h2>
+
+                <p>
+                    Jest to domyślna wartość właściwości position.
+                    Element znajduje się w normalnym przepływie dokumentu i nie reaguje na właściwości top, right, bottom oraz left.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>relative</h2>
+
+                <p>
+                    Element pozostaje w normalnym przepływie dokumentu, jednak może zostać przesunięty względem swojego pierwotnego położenia.
+                    Pozostałe elementy strony nadal traktują go tak, jakby znajdował się w swoim oryginalnym miejscu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>absolute</h2>
+
+                <p>
+                    Element zostaje usunięty z normalnego przepływu dokumentu.
+                    Jego pozycja wyznaczana jest względem najbliższego elementu nadrzędnego posiadającego właściwość position inną niż static.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>fixed</h2>
+
+                <p>
+                    Element zostaje przytwierdzony do okna przeglądarki.
+                    Pozostaje w tym samym miejscu nawet podczas przewijania strony internetowej.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>sticky</h2>
+
+                <p>
+                    Element początkowo zachowuje się jak relative.
+                    Po osiągnięciu określonego miejsca podczas przewijania strony staje się przyklejony do wskazanej krawędzi okna przeglądarki.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>top, right, bottom, left</h2>
+
+                <p>
+                    Są to właściwości pomocnicze określające przesunięcie elementu.
+                    Najczęściej wykorzystywane są wraz z wartościami relative, absolute, fixed oraz sticky.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <div class="additional-info-short">
+
+            <h2>Jak wykorzystać position do pozycjonowania elementów wewnątrz innego elementu?</h2>
+
+            <p>Na elemencie nadrzędnym ustawiamy <i>position: relative</i>, a na elementach które chcemy pozycjonować <i>position:absoulte</i>. <br>Wówczas będziemy mogli ustawić elementy korzystając z właściwości <i>left, right, top, bottom</i>.</p>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia position</h2>
+
+<pre>
+/* static */
+
+.box{
+
+    position: static;
+}
+
+
+
+/* relative */
+
+.box{
+
+    position: relative;
+
+    left: 50px;
+
+    top: 20px;
+}
+
+
+
+/* absolute */
+
+.box{
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 20px;
+}
+
+
+
+/* fixed */
+
+.menu{
+
+    position: fixed;
+
+    top: 0;
+
+    right: 0;
+}
+
+
+
+/* sticky */
+
+.header{
+
+    position: sticky;
+
+    top: 0;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

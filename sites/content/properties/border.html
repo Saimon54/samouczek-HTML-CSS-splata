@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Border">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość border w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość border w CSS</h1>
+
+            <p>
+                Właściwość border służy do tworzenia obramowań wokół elementów HTML.
+                Pozwala określać ich kolor, grubość oraz styl wyświetlania.
+                Obramowania są często wykorzystywane do wyróżniania elementów, tworzenia kart, formularzy oraz organizowania układu strony.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>border</h2>
+
+                <p>
+                    Skrócona właściwość umożliwiająca jednoczesne określenie grubości, stylu oraz koloru obramowania.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-width</h2>
+
+                <p>
+                    Określa grubość obramowania. Najczęściej wykorzystywane są jednostki px, em oraz rem.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-style</h2>
+
+                <p>
+                    Definiuje sposób wyświetlania obramowania. Bez tej właściwości obramowanie nie będzie widoczne.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-color</h2>
+
+                <p>
+                    Odpowiada za kolor obramowania elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-radius</h2>
+
+                <p>
+                    Pozwala zaokrąglać narożniki elementów. Jest często wykorzystywana podczas tworzenia nowoczesnych interfejsów.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-top</h2>
+
+                <p>
+                    Umożliwia definiowanie obramowania wyłącznie dla górnej krawędzi elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-right</h2>
+
+                <p>
+                    Umożliwia definiowanie obramowania wyłącznie dla prawej krawędzi elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-bottom</h2>
+
+                <p>
+                    Umożliwia definiowanie obramowania wyłącznie dla dolnej krawędzi elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-left</h2>
+
+                <p>
+                    Umożliwia definiowanie obramowania wyłącznie dla lewej krawędzi elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>border-collapse</h2>
+
+                <p>
+                    Właściwość wykorzystywana w tabelach HTML. Pozwala łączyć sąsiadujące obramowania komórek.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Najpopularniejsze style obramowania</h2>
+
+            <table>
+
+                <tr>
+
+                    <th>Wartość</th>
+                    <th>Opis</th>
+
+                </tr>
+
+                <tr>
+
+                    <td>solid</td>
+                    <td>Linia ciągła</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>dashed</td>
+                    <td>Linia kreskowana</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>dotted</td>
+                    <td>Linia kropkowana</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>double</td>
+                    <td>Linia podwójna</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>groove</td>
+                    <td>Efekt wyżłobienia</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>ridge</td>
+                    <td>Efekt wypukłości</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>inset</td>
+                    <td>Efekt wciśnięcia</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>outset</td>
+                    <td>Efekt wysunięcia</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>none</td>
+                    <td>Brak obramowania</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia border</h2>
+
+<pre>
+.box{
+
+    border: 2px solid black;
+}
+
+
+
+/* osobne właściwości */
+
+.box{
+
+    border-width: 2px;
+
+    border-style: solid;
+
+    border-color: red;
+}
+
+
+
+/* zaokrąglenie */
+
+.box{
+
+    border-radius: 20px;
+}
+
+
+
+/* pojedyncza krawędź */
+
+.box{
+
+    border-bottom: 4px solid blue;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

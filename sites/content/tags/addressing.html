@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Hiperłącza, Kotwice">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adresowanie w HTML 5</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Adresowanie w HTML 5</h1>
+
+            <p>
+                Hiperłącza w HTML umożliwiają przechodzenie pomiędzy stronami internetowymi, dokumentami oraz różnymi zasobami znajdującymi się w sieci. 
+                Dzięki nim możliwe jest tworzenie rozbudowanych struktur stron oraz nawigacji pomiędzy podstronami. 
+                Hiperłącza tworzone są przy pomocy znacznika a.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Adresowanie względne</h2>
+
+                <p>
+                    Adresowanie względne wykorzystuje ścieżki odnoszące się do aktualnej lokalizacji pliku. 
+                    Najczęściej używane jest podczas poruszania się pomiędzy podstronami tego samego projektu.
+                    Używając w ścieżce <strong>./</strong> odwołujemy się do bieżącego katalogu (ten, w którym jesteśmy), natomiast
+                    <strong>../</strong> daje dostęp do katalogu nadrzędnego (jeden poziom wyżej).
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Adresowanie bezwzględne</h2>
+
+                <p>
+                    Adresowanie bezwzględne wykorzystuje pełną ścieżkę lub adres zasobu znajdującego się w internecie.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Kotwice</h2>
+
+                <p>
+                    Kotwice umożliwiają szybkie przechodzenie do określonego miejsca na stronie internetowej. 
+                    Wykorzystują identyfikatory id oraz znak #.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2><a href="../../content/tags/a.html">Znacznik a</a></h2>
+
+                <p>
+                    Znacznik <strong>a</strong> służy do tworzenia hiperłączy. 
+                    Adres docelowy określany jest przy pomocy atrybutu href.
+                </p>
+
+            </div>
+
+        </div>
+
+        
+
+        <div class="links-section">
+
+            <h2>Do czego może prowadzić hiperłącze?</h2>
+
+            <ul>
+
+                <li>Strona internetowa</li>
+
+                <li>Dokument PDF lub plik tekstowy</li>
+
+                <li>Obrazek</li>
+
+                <li>Adres URL</li>
+
+                <li>Adres FTP</li>
+
+                <li>Adres e-mail</li>
+
+                <li>Inna podstrona projektu</li>
+
+                <li>Konkretne miejsce na stronie internetowej</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <div class="image-link">
+
+            <h2>Obrazek jako link</h2>
+
+            <p>
+                W HTML obrazek również może pełnić rolę hiperłącza. 
+                Wystarczy umieścić znacznik img wewnątrz znacznika a.
+            </p>
+
+<pre>
+&lt;a href="https://example.com"&gt;
+
+    &lt;img src="obrazek.png" alt="obrazek"&gt;
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="anchor-example">
+
+            <h2>Przykład kotwicy</h2>
+
+<pre>
+&lt;a href="#kontakt"&gt;
+    Przejdź do kontaktu
+&lt;/a&gt;
+
+
+
+&lt;section id="kontakt"&gt;
+
+    Sekcja kontaktowa
+
+&lt;/section&gt;
+</pre>
+
+        </div>
+
+
+        <div class="code-example">
+
+            <h2>Przykłady adresowania</h2>
+
+<pre>
+&lt;!-- Adresowanie względne --&gt;
+
+&lt;a href="../folder_z_podstronami/plik_który_chcemy_użyć"&gt;
+    podstrona
+&lt;/a&gt;
+
+&lt;a href="./plik_który_chcemy_użyć"&gt;
+    podstrona
+&lt;/a&gt;
+
+
+
+&lt;!-- Adresowanie bezwzględne --&gt;
+
+&lt;a href="https://www.google.com"&gt;
+    Google
+&lt;/a&gt;
+
+&lt;a href="/folder_projektu/folder_z_podstronami/plik_który_chcemy_użyć"&gt;
+    podstrona
+&lt;/a&gt;
+
+
+&lt;!-- Adres e-mail --&gt;
+
+&lt;a href="mailto:test@gmail.com"&gt;
+    Napisz email
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

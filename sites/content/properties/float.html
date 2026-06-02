@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Float">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość float w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość float w CSS</h1>
+
+            <p>
+                Właściwość float pozwala przesuwać elementy do lewej lub prawej krawędzi kontenera.
+                Pozostała zawartość strony może następnie opływać taki element.
+                Dawniej float był często wykorzystywany do budowania całych układów stron internetowych, jednak obecnie jego rolę przejęły Flexbox oraz Grid.
+                Nadal pozostaje przydatny podczas opływania obrazków przez tekst.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>float: left</h2>
+
+                <p>
+                    Element zostaje przesunięty do lewej krawędzi kontenera.
+                    Pozostała zawartość strony opływa go z prawej strony.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>float: right</h2>
+
+                <p>
+                    Element zostaje przesunięty do prawej krawędzi kontenera.
+                    Pozostała zawartość strony opływa go z lewej strony.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>float: none</h2>
+
+                <p>
+                    Jest to domyślna wartość właściwości float.
+                    Element zachowuje się standardowo i nie jest opływany przez inne elementy.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>float: inherit</h2>
+
+                <p>
+                    Powoduje odziedziczenie wartości właściwości float po elemencie nadrzędnym.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>clear</h2>
+
+                <p>
+                    Właściwość clear służy do zatrzymywania działania float.
+                    Dzięki niej można określić, po której stronie element nie może być opływany.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>clear: left</h2>
+
+                <p>
+                    Uniemożliwia opływanie elementu przez obiekty znajdujące się po lewej stronie.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>clear: right</h2>
+
+                <p>
+                    Uniemożliwia opływanie elementu przez obiekty znajdujące się po prawej stronie.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>clear: both</h2>
+
+                <p>
+                    Uniemożliwia opływanie elementu przez obiekty znajdujące się po obu stronach.
+                    Jest to najczęściej wykorzystywana wartość właściwości clear.
+                </p>
+
+            </div>
+
+
+
+
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Najważniejsze wartości float i clear</h2>
+
+            <table>
+
+                <tr><th>Właściwość</th><th>Najpopularniejsze wartości</th></tr>
+
+                <tr><td>float</td><td>left, right, none, inherit</td></tr>
+
+                <tr><td>clear</td><td>left, right, both, none</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia float</h2>
+
+<pre>
+/* obrazek po lewej */
+
+img{
+
+    float: left;
+
+    margin-right: 20px;
+}
+
+
+
+/* obrazek po prawej */
+
+img{
+
+    float: right;
+
+    margin-left: 20px;
+}
+
+
+
+/* zatrzymanie opływania */
+
+footer{
+
+    clear: both;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

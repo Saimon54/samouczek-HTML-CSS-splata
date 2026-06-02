@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Hiperłącza, A">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Znacznik a</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Znacznik a</h1>
+
+            <p>
+                Znacznik a służy do tworzenia hiperłączy umożliwiających przechodzenie pomiędzy stronami, dokumentami oraz innymi zasobami.
+                Jest jednym z najważniejszych elementów HTML, ponieważ to właśnie dzięki niemu możliwe jest nawigowanie po stronach internetowych.
+                Hiperłączem może być tekst, obrazek lub dowolny inny element umieszczony wewnątrz znacznika.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Atrybut href</h2>
+
+                <p>
+                    Atrybut href określa adres zasobu, do którego prowadzi hiperłącze.
+                    Bez jego podania odsyłacz nie będzie wskazywał żadnego miejsca.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut target</h2>
+
+                <p>
+                    Atrybut target określa sposób otwierania odsyłacza.
+                    Pozwala między innymi otworzyć stronę w nowej karcie przeglądarki.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut title</h2>
+
+                <p>
+                    Umożliwia dodanie krótkiego opisu wyświetlanego po najechaniu kursorem myszy na hiperłącze.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="additional-info-short">
+                <h2>Link do adresu e-mail</h2>
+
+                <p>
+                    Wykorzystując protokół mailto można uruchomić domyślny program pocztowy użytkownika i przygotować nową wiadomość.
+                </p>
+                
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Najpopularniejsze wartości target</h2>
+
+            <table>
+
+                <tr><th>Wartość</th><th>Działanie</th></tr>
+
+                <tr><td>_self</td><td>Otwarcie w bieżącej karcie</td></tr>
+
+                <tr><td>_blank</td><td>Otwarcie w nowej karcie</td></tr>
+
+                <tr><td>_parent</td><td>Otwarcie w nadrzędnym oknie</td></tr>
+
+                <tr><td>_top</td><td>Otwarcie w najwyższym oknie</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Podstawowy odsyłacz</h2>
+
+<pre>
+&lt;a href="https://example.com"&gt;
+
+    Odwiedź stronę
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Otwarcie w nowej karcie</h2>
+
+<pre>
+&lt;a
+    href="https://example.com"
+    target="_blank"
+&gt;
+
+    Strona internetowa
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Link do adresu e-mail</h2>
+
+<pre>
+&lt;a href="mailto:kontakt@example.com"&gt;
+
+    Napisz do nas
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Link do numeru telefonu</h2>
+
+<pre>
+&lt;a href="tel:+48123456789"&gt;
+
+    Zadzwoń
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Pobieranie pliku</h2>
+
+<pre>
+&lt;a
+    href="dokument.pdf"
+    download
+&gt;
+
+    Pobierz dokument
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

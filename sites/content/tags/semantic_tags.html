@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Semantic Tags, HTML5">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Znaczniki semantyczne w HTML 5</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Znaczniki semantyczne w HTML 5</h1>
+
+            <p>
+                Znaczniki semantyczne w HTML opisują znaczenie oraz rolę elementów znajdujących się na stronie internetowej. 
+                Dzięki nim kod staje się bardziej czytelny zarówno dla programistów jak i wyszukiwarek internetowych oraz czytników ekranu. 
+                Znaczniki semantyczne pomagają lepiej organizować strukturę strony i ułatwiają jej pozycjonowanie.
+            </p>
+
+        </div>
+
+
+
+        <div class="semantic-info">
+
+            <h2><a href="../../content/tags/div_span.html" >Div i span</a></h2>
+
+            <p>
+                Znaczniki <strong>div</strong> oraz <strong>span</strong> nie są znacznikami semantycznymi. 
+                Służą głównie do grupowania elementów oraz stylizacji przy pomocy CSS. 
+                Nie określają jednak znaczenia zawartości znajdującej się wewnątrz nich.
+            </p>
+
+        </div>
+
+
+            <h2>Do czego służą Najważniejsze z nich</h2>
+        <div class="section-mid">
+            
+
+            <div class="tag-description">
+
+                <h2>header</h2>
+
+                <p>
+                    Znacznik <strong>header</strong> reprezentuje nagłówek strony lub sekcji. 
+                    Najczęściej zawiera logo, tytuł strony oraz menu nawigacyjne.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>nav</h2>
+
+                <p>
+                    Znacznik <strong>nav</strong> służy do tworzenia sekcji nawigacyjnej zawierającej linki do innych podstron.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>main</h2>
+
+                <p>
+                    Znacznik <strong>main</strong> zawiera główną treść dokumentu HTML. 
+                    Powinien występować tylko raz na stronie.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>section</h2>
+
+                <p>
+                    Znacznik <strong>section</strong> służy do wydzielania większych sekcji tematycznych strony internetowej.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>article</h2>
+
+                <p>
+                    Znacznik <strong>article</strong> reprezentuje niezależny fragment treści, np. artykuł, wpis blogowy lub post.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>aside</h2>
+
+                <p>
+                    Znacznik <strong>aside</strong> zawiera dodatkowe informacje powiązane z główną treścią strony.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>footer</h2>
+
+                <p>
+                    Znacznik <strong>footer</strong> reprezentuje stopkę strony lub sekcji. 
+                    Najczęściej zawiera prawa autorskie oraz dane kontaktowe.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>figure i figcaption</h2>
+
+                <p>
+                    Znacznik <strong>figure</strong> służy do osadzania ilustracji, zdjęć lub diagramów. 
+                    Natomiast <strong>figcaption</strong> pozwala dodać podpis opisujący zawartość elementu figure.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="figure-example">
+
+            <h2>Przykład figure i figcaption</h2>
+
+            <figure>
+
+                <img src="../../../img/canaria_img.png" alt="przykładowy obrazek">
+
+                <figcaption>
+                    Hiszpania wyspy kanaryjskie
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+
+
+        <div class="semantic-list">
+
+            <h2>Najpopularniejsze znaczniki semantyczne</h2>
+
+            <ul>
+
+                <li>header</li>
+                <li>nav</li>
+                <li>main</li>
+                <li>section</li>
+                <li>article</li>
+                <li>aside</li>
+                <li>footer</li>
+                <li>figure</li>
+                <li>figcaption</li>
+                <li>details</li>
+                <li>mark</li>
+                <li>summary</li>
+                <li>time</li>
+
+            </ul>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Kod HTML dla przykładowych znaczników semantycznych</h2>
+
+<pre>
+&lt;header&gt;
+    Nagłówek strony
+&lt;/header&gt;
+
+
+
+&lt;main&gt;
+
+    &lt;section&gt;
+
+        &lt;article&gt;
+            Artykuł
+        &lt;/article&gt;
+
+    &lt;/section&gt;
+
+&lt;/main&gt;
+
+
+
+&lt;footer&gt;
+    Stopka strony
+&lt;/footer&gt;
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+ 
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

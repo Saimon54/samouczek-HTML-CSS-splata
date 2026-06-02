@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, cite, q, blockquote">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cytaty i źródła w HTML 5</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Cytaty i źródła w HTML 5</h1>
+
+            <p>
+                HTML udostępnia kilka znaczników służących do oznaczania cytatów oraz źródeł informacji.
+                Dzięki nim przeglądarka oraz inne narzędzia mogą poprawnie interpretować przytoczone fragmenty tekstu.
+                Najczęściej wykorzystywane znaczniki tego typu to cite, q oraz blockquote.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Znacznik cite</h2>
+
+                <p>
+                    Znacznik cite służy do oznaczania tytułu dzieła, publikacji lub źródła, z którego pochodzi dana informacja.
+                    Może odnosić się między innymi do książek, artykułów, filmów, stron internetowych czy prac naukowych.
+                    Domyślnie jego zawartość wyświetlana jest kursywą.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik q</h2>
+
+                <p>
+                    Znacznik q przeznaczony jest do krótkich cytatów umieszczanych wewnątrz akapitu lub innego fragmentu tekstu.
+                    Przeglądarka automatycznie dodaje cudzysłowy wokół jego zawartości.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik blockquote</h2>
+
+                <p>
+                    Znacznik blockquote służy do umieszczania dłuższych cytatów zajmujących osobny blok na stronie.
+                    Tego typu cytaty są zwykle wyświetlane z dodatkowym wcięciem względem pozostałej treści.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut cite</h2>
+
+                <p>
+                    Atrybut cite może zostać użyty w znaczniku blockquote i zawiera adres URL wskazujący źródło cytowanego materiału.
+                    Nie jest on widoczny dla użytkownika, ale stanowi dodatkową informację o pochodzeniu treści.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Porównanie znaczników</h2>
+
+            <table>
+
+                <tr><th>Znacznik</th><th>Zastosowanie</th></tr>
+
+                <tr><td>cite</td><td>Oznaczanie źródła lub tytułu dzieła</td></tr>
+
+                <tr><td>q</td><td>Krótki cytat w treści tekstu</td></tr>
+
+                <tr><td>blockquote</td><td>Dłuższy cytat umieszczony w osobnym bloku</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia</h2>
+
+<pre>
+&lt;p&gt;
+
+Według książki
+&lt;cite&gt;Pan Tadeusz&lt;/cite&gt;
+jest to jeden z najważniejszych utworów polskiej literatury.
+
+&lt;/p&gt;
+
+
+
+&lt;p&gt;
+
+Autor napisał:
+&lt;q&gt;Wiedza to potęga.&lt;/q&gt;
+
+&lt;/p&gt;
+
+
+
+&lt;blockquote cite="https://example.com"&gt;
+
+Nauka jest doświadczeniem.
+Wszystko inne jest tylko informacją.
+
+&lt;/blockquote&gt;
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Font, Czcionki">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość font w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość font w CSS</h1>
+
+            <p>
+                Właściwość font odpowiada za wygląd tekstu na stronie internetowej.
+                Pozwala kontrolować rodzaj czcionki, jej rozmiar, grubość, styl oraz wysokość linii.
+                Odpowiednie formatowanie tekstu ma ogromny wpływ na czytelność oraz estetykę witryny internetowej.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>font</h2>
+
+                <p>
+                    Skrócona właściwość pozwalająca jednocześnie określić kilka parametrów czcionki w jednej regule CSS.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>font-family</h2>
+
+                <p>
+                    Określa rodzinę czcionek wykorzystywaną przez element. Możliwe jest podanie kilku czcionek zapasowych.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>font-size</h2>
+
+                <p>
+                    Odpowiada za rozmiar tekstu. Najczęściej wykorzystywane są jednostki px, em oraz rem.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>font-weight</h2>
+
+                <p>
+                    Określa grubość znaków. Może przyjmować wartości tekstowe lub liczbowe.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>font-style</h2>
+
+                <p>
+                    Pozwala ustawić styl tekstu, np. kursywę.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>font-variant</h2>
+
+                <p>
+                    Umożliwia wyświetlanie tekstu w taki sposób, że małe litery są stylowane tak jak duże (przykład poniżej).
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>line-height</h2>
+
+                <p>
+                    Określa wysokość pojedynczego wiersza tekstu i wpływa na jego czytelność.
+                </p>
+
+            </div>
+
+
+        </div>
+
+        <div class="definition-example">
+
+            <h2>Wykorzystanie font-variant</h2>
+
+            <dl>
+
+                <dt>font-variant: normal (domyślna wartość)</dt>
+                <dd>Ala ma kota</dd>
+
+                <dt>font-variant: small-caps</dt>
+                <dd style="font-variant: small-caps;">Ala ma kota</dd>
+
+            </dl>
+
+        </div>
+
+
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia font</h2>
+
+<pre>
+/* rodzina czcionek */
+
+p{
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/* rozmiar */
+
+p{
+
+    font-size: 20px;
+}
+
+
+
+/* grubość */
+
+p{
+
+    font-weight: bold;
+}
+
+
+
+/* kursywa */
+
+p{
+
+    font-style: italic;
+}
+
+
+
+/* skrócony zapis */
+
+p{
+
+    font: italic bold 20px/1.5 Arial;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

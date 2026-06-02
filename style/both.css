@@ -1,0 +1,521 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+:root {
+    --topic-link-width: 280px;
+}
+
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
+body {
+
+    background-color: #eef2f6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 20px;
+    gap: 15px;
+    color: #1f2937;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
+header,
+.section-container,
+body > main,
+.info_section,
+footer {
+
+    grid-column: 2 / span 10;
+    background-color: #ffffff;
+    border: 1px solid #d7dee8;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    width: 100%;
+    max-width: 1400px;
+    min-width: 0;
+    margin: 0 auto;
+
+}
+
+
+
+
+
+header {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 18px 25px;
+    align-items: center;
+}
+
+
+
+
+
+
+
+header section {
+    grid-column: span 3;
+}
+
+
+header img {
+    width: 90px;
+    height: auto;
+}
+
+
+
+
+nav {
+    grid-column: span 9;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+
+
+nav a:hover {
+    color: #0f4c81;
+}
+
+
+
+
+
+.section-container{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+    overflow-wrap: break-word;
+}
+
+.section-top{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+}
+
+.section-top p{
+    max-width: 1000px;
+    line-height: 1.7;
+}
+
+.section-mid{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 50px;
+    width: 100%;
+    min-width: 0;
+}
+
+.section-bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tags-rules ul{
+    margin-top: 20px;
+    list-style-type:disc;
+}
+
+.section-top h2,
+.section-container h2,
+.section-bottom h2{
+    font-size: 30px;
+    text-align: center;
+
+}
+
+.section-container img{
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.section-mid dl{
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.section-mid dt{
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.section-mid dd{
+    margin-top: 5px;
+}
+
+
+
+
+
+body > main {
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 80px;
+    padding: 40px;
+    min-width: 0;
+}
+
+
+
+.main-column{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    max-width: 100%;
+    min-width: 0;
+}
+
+
+
+.main-column h2{
+    text-align: center;
+}
+
+
+
+.nested-topics,
+.tags-row-one,
+.tags-row-two {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: var(--topic-link-width);
+    max-width: 100%;
+}
+
+
+
+.tags{
+
+    display: flex;
+    gap: 20px;
+    max-width: 100%;
+}
+
+
+
+.nested-topics li,
+.tags-row-one li,
+.tags-row-two li{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e8f1f8;
+    list-style-type: none;
+    text-align: center;
+    width: 100%;
+    max-width: 100%;
+    min-height: 40px;
+    border: 1px solid #b9c9d8;
+    border-radius: 8px;
+}
+
+
+
+.tags a,
+.nested-topics a{
+
+    text-decoration: none;
+    color: #12324a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 40px;
+    padding: 10px 12px;
+}
+
+
+
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 18px;
+}
+
+
+
+
+
+@media (max-width: 767px) {
+
+    body {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+
+
+
+    header,
+    .section-container,
+    body > main,
+    footer {
+        grid-column: span 1;
+    }
+
+
+
+    header {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+
+
+    header section,
+    nav {
+        grid-column: span 1;
+    }
+
+
+
+    header img{
+        width: 70px;
+    }
+
+
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+
+
+    nav a{
+        font-size: 16px;
+    }
+
+
+
+    .section-container{
+        padding: 20px;
+        gap: 30px;
+    }
+
+
+
+    .section-container img{
+        display: none;
+    }
+
+
+
+    .section-top h2,
+    .section-container h2,
+    .section-bottom h2{
+        font-size: 24px;
+    }
+
+
+
+    .section-top p,
+    .section-mid dl{
+        font-size: 15px;
+    }
+
+
+
+    .section-mid{
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+
+    body > main{
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+
+
+    .tags{
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+
+
+    .nested-topics li,
+    .tags-row-one li,
+    .tags-row-two li{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .nested-topics,
+    .tags-row-one,
+    .tags-row-two {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+
+
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    body {
+        grid-template-columns: repeat(8, 1fr);
+        padding: 15px;
+    }
+
+
+
+    header,
+    .section-container,
+    body > main,
+    footer {
+
+        grid-column: 1 / span 8;
+    }
+
+
+
+    header{
+        padding: 20px;
+    }
+
+
+
+    header img{
+        width: 80px;
+    }
+
+
+
+    nav{
+        gap: 20px;
+    }
+
+
+
+    nav a{
+        font-size: 17px;
+    }
+
+
+
+    .section-container{
+        padding: 30px;
+    }
+
+
+
+    .section-mid{
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+
+    .section-container img{
+        max-width: 500px;
+    }
+
+
+
+    body > main{
+        gap: 50px;
+    }
+
+
+
+    .tags{
+        justify-content: center;
+    }
+
+}
+
+
+
+
+
+@media (min-width: 1025px) {
+
+    body {
+        grid-template-columns: repeat(12, 1fr);
+    }
+
+
+
+    header,
+    .section-container,
+    body > main,
+    footer {
+
+        grid-column: 2 / span 10;
+    }
+
+
+
+    .section-mid{
+        flex-direction: row;
+    }
+
+
+
+    body > main{
+        flex-direction: row;
+    }
+
+}

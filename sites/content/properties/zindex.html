@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Z-Index">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Właściwość z-index w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Właściwość z-index w CSS</h1>
+
+            <p>
+                Właściwość z-index określa kolejność wyświetlania elementów nakładających się na siebie.
+                Dzięki niej można zdecydować, który element ma znajdować się na pierwszym planie, a który ma zostać umieszczony pod innymi obiektami.
+                Właściwość ta może być wykorzystywana podczas tworzenia menu, galerii zdjęć oraz różnego rodzaju nakładających się elementów interfejsu.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Zasada działania</h2>
+
+                <p>
+                    Im większa wartość z-index, tym wyżej znajduje się element względem innych nakładających się elementów.
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <h2>Powiązanie z position</h2>
+
+        <p>
+            W większości przypadków z-index działa prawidłowo jedynie dla elementów posiadających właściwość position ustawioną na relative, absolute, fixed lub sticky.
+        </p>
+
+
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia z-index</h2>
+
+<pre>
+.box-one{
+
+    position: absolute;
+
+    z-index: 1;
+}
+
+
+
+.box-two{
+
+    position: absolute;
+
+    z-index: 2;
+}
+
+
+
+/* element pod spodem */
+
+.background{
+
+    position: absolute;
+
+    z-index: -1;
+}
+
+
+
+/* menu nad całą stroną */
+
+nav{
+
+    position: fixed;
+
+    z-index: 999;
+}
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

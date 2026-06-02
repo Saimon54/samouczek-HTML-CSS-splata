@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Image Maps, Mapa odsyłaczy">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mapa odsyłaczy</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Mapa odsyłaczy w HTML 5</h1>
+
+
+
+        </div>
+
+
+
+        <div class="map-info">
+
+            
+
+            <p>
+                Mapa odsyłaczy działa na zasadzie „nałożenia niewidocznej warstwy” na obrazek, 
+                na której umieszczane są figury geometryczne, których powierzchnia działa jak hiperłącze.
+                Jest to fajny sposób na stworzenie menu strony w przypadku kiedy całą jej szerokość zajmuje obrazek.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Znacznik map</h2>
+
+                <p>
+                    Znacznik <strong>map</strong> definiuje mapę odsyłaczy dla obrazka. 
+                    W jego wnętrzu umieszczane są obszary aktywne.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik area</h2>
+
+                <p>
+                    Znacznik <strong>area</strong> definiuje pojedynczy obszar aktywny na obrazku. 
+                    Może mieć różne kształty, np. prostokąt, koło lub wielokąt.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut usemap</h2>
+
+                <p>
+                    Atrybut <strong>usemap</strong> łączy obrazek z konkretną mapą odsyłaczy.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut coords</h2>
+
+                <p>
+                    Atrybut <strong>coords</strong> określa współrzędne aktywnego obszaru na obrazku.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="shapes-section">
+
+            <h2>Dostępne figury geometryczne</h2>
+
+            <ul>
+
+                <li>rect — prostokąt</li>
+
+                <li>circle — koło</li>
+
+                <li>poly — wielokąt</li>
+
+                <li>default — cały obrazek</li>
+
+            </ul>
+
+        </div>
+
+        <h2>Przykład mapy odsyłaczy</h2>
+        <div class="sitemap">
+            
+            <map name="mapa">
+                    <area 
+            shape="poly" 
+            coords="170,58,528,58,321,195"
+            href="../../../index.html"
+            alt="trójkąt"
+        >
+            <area 
+            shape="circle" 
+            coords="112,245,35"
+            href="../../../index.html"
+            alt="koło"
+        >
+                    <area 
+            shape="rect" 
+            coords="529,195,715,315"
+            href="../../../index.html"
+            alt="prostokąt"
+        >
+
+            </map>
+
+            <img src="../../../img/site_img.jfif" alt="mapa-odsyłaczy" usemap="#mapa" class="map-img">
+            <p class="map-note">Powyższa mapa odsyłaczy działa prawidłowo jedynie na komputerach.</p>
+        </div>
+
+        
+
+
+
+        <div class="map-example">
+
+            <h2>Kod powyższej mapy</h2>
+
+<pre>
+&lt;map name="mapa"&gt;
+
+    &lt;area 
+        shape="poly" 
+        coords="170,58,528,58,321,195"
+        href="../../../index.html"
+        alt="trójkąt"
+    &gt;
+
+
+
+    &lt;area 
+        shape="circle" 
+        coords="112,245,35"
+        href="../../../index.html"
+        alt="koło"
+    &gt;
+
+
+
+    &lt;area 
+        shape="rect" 
+        coords="529,195,715,315"
+        href="../../../index.html"
+        alt="prostokąt"
+    &gt;
+
+&lt;/map&gt;
+
+
+
+&lt;img 
+    src="../../../img/site_img.jfif" 
+    alt="mapa-odsyłaczy" 
+    usemap="#mapa"
+&gt;
+</pre>
+
+        </div>
+
+
+
+        
+
+    </section>
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,547 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
+body {
+
+    background-color: #eef2f6;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 20px;
+    gap: 5px;
+    color: #1f2937;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+
+
+header,
+.slider-container,
+body > main,
+.info_section,
+footer {
+
+    grid-column: 3/ span 8;
+    background-color: #ffffff;
+    border: 1px solid #d7dee8;
+    border-radius: 8px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    min-width: 0;
+
+}
+
+
+
+
+header {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 18px 25px;
+    padding-left: 5rem;
+    padding-right: 5rem;
+    min-width: 0;
+}
+
+
+
+
+
+header section {
+    grid-column: span 3;
+}
+
+
+
+header  img {
+    width: 20%;
+    height: auto;
+}
+
+
+
+
+
+nav {
+    grid-column: span 9;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    min-width: 0;
+}
+
+
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+
+
+nav a:hover {
+    color: #0f4c81;
+}
+
+
+
+
+.slider-container{
+    padding: 20px;
+}
+
+
+#undertext{
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.slider-wrapper{
+    position: relative;
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+
+
+.slider{
+    display: flex;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.25);
+    border-radius: 8px;
+}
+
+.slider img{
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    background-color: #ffffff;
+    scroll-snap-align: start;
+}
+
+
+.slider-nav{
+    display: flex;
+    column-gap: 16px;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+}
+
+
+
+.slider-nav a{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #fff;
+    opacity: 0.75;
+    transition: opacity ease 250ms;
+}
+
+
+
+.slider-nav a:hover{
+    opacity: 3;
+}
+
+
+
+.slider::-webkit-scrollbar{
+    display: none;
+}
+
+.image-source{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.image-source a{
+    color: #0f4c81;
+    text-decoration: none;
+}
+
+
+
+
+
+
+body > main {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 30px 20px;
+    min-width: 0;
+}
+
+
+
+
+.html_section {
+    grid-column: 2 / span 4;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+.css_section {
+    grid-column: 8 / span 4;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+
+
+.diamond {
+    width: 240px;
+    height: 110px;
+    background-color: #e8f1f8;
+    border: 1px solid #b9c9d8;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    font-weight: bold;
+    transition: 1s;
+    text-decoration: none;
+    color: #12324a;
+}
+
+
+
+.diamond:hover {
+    transform: scale(1.05);
+    background-color: #d9eaf7;
+    border-color: #0f4c81;
+}
+
+
+
+
+
+.info_section {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 40px 20px;
+    min-width: 0;
+}
+
+
+
+
+
+article {
+    grid-column: span 6;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    font-size: 24px;
+    min-width: 0;
+}
+
+
+
+
+
+.info_section main {
+grid-column: span 6;
+min-width: 0;
+}
+
+
+
+.info_section h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+
+
+input,
+textarea {
+    padding: 13px;
+    border-radius: 8px;
+    border: 1px solid #b9c9d8;
+    background-color: white;
+    font-size: 13px;
+}
+
+
+
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+form button {
+    align-self: center;
+    padding: 12px 34px;
+    border: 1px solid #0f4c81;
+    border-radius: 8px;
+    background-color: #0f4c81;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+form button:hover {
+    background-color: #12324a;
+    border-color: #12324a;
+}
+
+
+
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 18px;
+}
+
+
+
+
+
+@media (max-width: 767px){
+
+    body {
+
+        grid-template-columns: 1fr;
+
+        padding: 10px;
+    }
+
+
+
+    header,
+    body > main,
+    .info_section,
+    footer{
+
+        grid-column: span 1;
+    }
+
+
+
+    .slider-container{
+
+        display: none;
+    }
+
+
+
+    header{
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+
+
+    header img{
+
+        width: 70px;
+    }
+
+
+
+    nav{
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+    }
+
+
+
+    nav a{
+
+        font-size: 16px;
+    }
+
+
+
+    body > main{
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 40px;
+    }
+
+
+
+    .html_section,
+    .css_section{
+
+        width: 100%;
+        justify-content: center;
+    }
+
+
+
+    .diamond{
+
+        width: 90%;
+
+        max-width: 450px;
+
+        min-height: 120px;
+    }
+
+
+
+    .info_section{
+
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+    }
+
+
+
+    article,
+    .info_section main{
+
+        grid-column: span 1;
+    }
+
+}
+
+
+
+
+@media (min-width: 768px) and (max-width: 1024px){
+
+    body{
+
+        grid-template-columns: repeat(8,1fr);
+
+        padding: 15px;
+    }
+
+
+
+    header,
+    .slider-container,
+    body > main,
+    .info_section,
+    footer{
+
+        grid-column: 1 / span 8;
+    }
+
+
+
+    header{
+
+        padding: 20px;
+    }
+
+
+
+    header img{
+
+        width: 80px;
+    }
+
+
+
+    nav{
+
+        gap: 20px;
+    }
+
+
+
+    body > main{
+
+        padding: 30px;
+    }
+
+
+
+    .diamond{
+
+        width: 220px;
+    }
+
+}
+
+
+
+
+@media (min-width: 1025px){
+
+    body{
+
+        grid-template-columns: repeat(12,1fr);
+    }
+
+}
+

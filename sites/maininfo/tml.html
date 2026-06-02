@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Szymon Plata">
+  <meta name="keywords" content="HTML, CSS, Tutorial, Tuto, CSS properties, HTML tags">
+  <meta name="generator" content="Visual Studio Code">
+  <meta name="description" content="HTML and CSS Tutorial for begginers. Created by ZSŁ 1st year programming/IT class student">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samouczek HTML</title>
+
+  <link rel="stylesheet" href="../../style/both.css">
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../index.html">Strona główna</a>
+            <a href="tml.html">HTML</a>
+            <a href="cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h2>Czym jest HTML</h2>
+
+            <p>HTML (HyperText Markup Language) to podstawowy język znaczników wykorzystywany do tworzenia stron internetowych. Każda witryna dostępna w sieci opiera się na strukturze przygotowanej właśnie przy pomocy HTML.<br> Język ten pozwala definiować elementy strony, takie jak nagłówki, akapity, obrazy, linki, formularze czy tabele. Aktualnie najnowszym i najpopularniejszym standardem jest HTML5, który wprowadził wiele nowoczesnych rozwiązań ułatwiających tworzenie przejrzystych i responsywnych stron internetowych.</p>
+
+        </div>
+
+        
+        <h2>Podstawowa struktura strony</h2>
+
+        <div class="section-mid">
+            
+            <img src="../../img/basic_structure.png" alt="podstawowa struktura strony - foto">
+
+            <dl>
+                <dt>!DOCTYPE html</dt>
+                <dd>Wszystkie dokumenty muszą się zaczynać od deklaracji DOCTYPE, jest to informacja dla przeglądarki jakiego typu jest plik. Deklaracja DOCTYPE nie rozróżnia wielkości znaków</dd>
+
+                <dt>html lang="pl"</dt>
+                <dd>Znacznik html określa początek i koniec dokumetu html, natomiast jego atrybut lang informuje o języku elementów treści, w tym przypadku jest to język polski.</dd>
+
+                <dt>head</dt>
+                <dd>Znacznik head zawiera informacje o stronie internetowej, które nie są widoczne bezpośrednio dla użytkownika w oknie przeglądarki. Umieszcza się w nim między innymi tytuł strony, metadane, odwołania do plików CSS, oraz informacje ważne dla przeglądarek i wyszukiwarek internetowych</dd>
+
+                <dt>meta</dt>
+                <dd>Jest to informacja o danych. Zazwyczaj znaczniki te używane są do określenia zestawu znaków, opisu strony, słów kluczowych, autora dokumentu, ustawień okna wyświetlania. Informacje zawarte w meta nie są wyświetlane na stronie. Użyty atrybut - charset, z wartością UTF-8 ustala rodzaj kodowania znaków.</dd>
+
+                <dt>title</dt>
+                <dd>Definiuje tytuł dokumetu. Może być tylko tekstem. Znacznik Ten jest używany przez silnik przeglądarki do podjęcia decyzji w jakiej kolejności wyświetlić strony w wyniku wyszukiwania</dd>
+
+                <dt>body</dt>
+                <dd>Zawiera całą właściwą treść dokumetu HTML, może być tylko 1 element body w dokumencie HTML.</dd>
+            </dl>
+            
+
+
+
+        </div>
+
+
+
+        <div class="section-bottom">
+            <h2>Zasady znaczników</h2>
+            <ul>
+                <li>Nigdy nie krzyżuj znaczników</li>
+
+                <li>Zawsze zamykaj wszystkie znaczniki</li>
+
+                <li>Wpisując znaczniki i atrybuty zawsze używaj małych liter</li>
+
+                <li>Używaj cudzysłowów dla wszystkich atrybutów</li>
+
+                <li>Uważaj ze znakami specjalnymi</li>
+            </ul>
+        </div>
+
+
+        
+
+
+
+
+    </section>
+
+
+
+
+
+<main>
+
+    <section class="main-column">
+
+        <h2>Zagadnienia zbiorowe</h2>
+
+        <ul class="nested-topics">
+
+            <li><a href="../content/tags/tables.html">Tabele</a></li>
+            <li><a href="../content/tags/lists.html">Listy</a></li>
+            <li><a href="../content/tags/forms.html">Formularze</a></li>
+            <li><a href="../content/tags/semantic_tags.html" >Znaczniki semantyczne</a></li>
+            <li><a href="../content/tags/addressing.html" >Adresowanie</a></li>
+
+        </ul>
+
+    </section>
+
+
+
+    <section class="main-column">
+
+        <h2>Znaczniki</h2>
+
+        <div class="tags">
+
+            <ul class="tags-row-one">
+
+                <li><a href="../content/tags/comment.html">&lt;!--...--&gt;</a></li>
+                <li><a href="../content/tags/citation.html">&lt;cite&gt;, &lt;q&gt;, &lt;blockquote&gt;</a></li>
+                <li><a href="../content/tags/photo.html">&lt;img&gt;</a></li>
+                <li><a href="../content/tags/div_span.html">&lt;div&gt; i &lt;span&gt;</a></li>
+                <li><a href="../content/tags/a.html">&lt;a&gt;</a></li>
+
+            </ul>
+
+
+
+            <ul class="tags-row-two">
+
+                <li><a href="../content/tags/input_button.html">&lt;input&gt; i &lt;button&gt;</a></li>
+                <li><a href="../content/tags/sup_sub.html">&lt;sup&gt; i &lt;sub&gt;</a></li>
+                <li><a href="../content/tags/sel.html">&lt;select&gt;</a></li>
+                <li><a href="../content/tags/br_hr.html">&lt;br&gt; i &lt;hr&gt;</a></li>
+                <li><a href="../content/tags/h1_h6_p.html">&lt;h1&gt; do &lt;h6&gt; i &lt;p&gt;</a></li>
+
+            </ul>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+   
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

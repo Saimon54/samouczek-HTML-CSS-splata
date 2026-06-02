@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, IMG, Obrazki">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Znacznik img</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Znacznik img</h1>
+
+            <p>
+                Znacznik img służy do wyświetlania obrazów na stronie internetowej.
+                Jest jednym z najczęściej wykorzystywanych elementów HTML i pozwala umieszczać fotografie, ilustracje, ikony, logotypy oraz grafiki dekoracyjne.
+                Znacznik img jest znacznikiem pustym, co oznacza, że nie posiada znacznika zamykającego.
+                Do poprawnego działania wymaga określenia lokalizacji pliku graficznego za pomocą atrybutu src.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Atrybut src</h2>
+
+                <p>
+                    Atrybut src określa ścieżkę do pliku graficznego, który ma zostać wyświetlony na stronie.
+                    Może wskazywać zarówno plik znajdujący się na serwerze, jak i zasób dostępny pod adresem URL.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut alt</h2>
+
+                <p>
+                    Atrybut alt zawiera tekst alternatywny wyświetlany wtedy, gdy obraz nie może zostać załadowany.
+                    Jest również wykorzystywany przez czytniki ekranowe wspomagające osoby niewidome.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut width</h2>
+
+                <p>
+                    Atrybut width pozwala określić szerokość obrazka.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut height</h2>
+
+                <p>
+                    Atrybut height określa wysokość obrazka.
+                    Zaleca się zachowanie proporcji obrazu, aby uniknąć jego zniekształcenia.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut title</h2>
+
+                <p>
+                    Atrybut title pozwala wyświetlić dodatkową informację po najechaniu kursorem myszy na obrazek.
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+
+
+        <div class="additional-info-short">
+            <h2>Obraz jako hiperłącze</h2>
+
+            <p>
+                Obrazek może zostać umieszczony wewnątrz znacznika a, dzięki czemu po kliknięciu będzie działał jak odsyłacz.
+            </p>
+
+            <h2><a href="../properties/site_map.html" style="color: inherit;" target="_blank">Mapa odsyłaczy</a></h2>
+
+            <p>
+                Obraz może zostać połączony ze znacznikiem map, tworząc mapę odsyłaczy, w której różne fragmenty grafiki prowadzą do różnych miejsc.
+            </p>
+        </div>
+
+
+
+
+        <div class="code-example">
+
+            <h2>Podstawowy sposób umieszczania obrazka na stronie internetowej</h2>
+
+<pre>
+&lt;img
+    src="../../../img/kot.jpg"
+    alt="Zdjęcie kota"
+&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Obrazek z określonym rozmiarem</h2>
+
+<pre>
+&lt;img
+    src="../../../img/logo.png"
+    alt="Logo strony"
+    width="300"
+    height="150"
+&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Obraz jako hiperłącze</h2>
+
+<pre>
+&lt;a href="../../../index.html"&gt;
+
+    &lt;img
+        src="../../../img/logo.png"
+        alt="Logo strony"
+    &gt;
+
+&lt;/a&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Obrazek z podpowiedzią</h2>
+
+<pre>
+&lt;img
+    src="../../../img/fotografia.jpg"
+    alt="Fotografia"
+    title="Zdjęcie wykonane podczas wakacji"
+&gt;
+</pre>
+
+        </div>
+
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

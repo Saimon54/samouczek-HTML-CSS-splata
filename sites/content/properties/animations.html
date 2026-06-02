@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Animacje CSS">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Animacje w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Animacje w CSS</h1>
+
+            <p>
+                Animacje w CSS umożliwiają tworzenie efektów ruchu oraz płynnych przejść pomiędzy różnymi stanami elementów. 
+                Dzięki nim strony internetowe mogą wyglądać nowocześniej i bardziej interaktywnie.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>@keyframes</h2>
+
+                <p>
+                    Reguła keyframes definiuje przebieg animacji oraz określa jak element ma wyglądać w poszczególnych etapach animacji.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-name</h2>
+
+                <p>
+                    Właściwość animation-name określa nazwę animacji przypisanej do elementu.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-duration</h2>
+
+                <p>
+                    Właściwość animation-duration określa czas trwania animacji.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-delay</h2>
+
+                <p>
+                    Właściwość animation-delay ustawia opóźnienie przed rozpoczęciem animacji.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-iteration-count</h2>
+
+                <p>
+                    Właściwość animation-iteration-count określa ile razy animacja ma zostać powtórzona.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-direction</h2>
+
+                <p>
+                    Właściwość animation-direction określa kierunek odtwarzania animacji.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-timing-function</h2>
+
+                <p>
+                    Właściwość animation-timing-function odpowiada za tempo przebiegu animacji.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>animation-fill-mode</h2>
+
+                <p>
+                    Właściwość animation-fill-mode określa styl elementu przed rozpoczęciem lub po zakończeniu animacji.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="animation-preview">
+
+            <h2>Przykład animacji</h2>
+
+            <div class="animated-box-one"></div>
+            <div class="animated-box-two"></div>
+
+
+        </div>
+
+
+        <div class="code-example">
+
+            <h2>Kod wykorzystany do powyższej animacji</h2>
+
+<pre>
+    HTML:
+
+            &lt;div class="animated-box-one"&gt;&lt;/div&gt;
+            &lt;div class="animated-box-two"&gt;&lt;/div&gt;
+           
+    CSS:
+
+
+            .animated-box-one{
+
+                width: 120px;
+                height: 120px;
+
+                background-color: #0f4c81;
+
+                border-radius: 90px;
+
+                animation-name: moveBox;
+                animation-duration: 5s;
+                animation-iteration-count: infinite;
+                animation-direction: alternate;
+                animation-timing-function: ease-in-out;
+            }
+
+            .animated-box-two{
+
+                width: 120px;
+                height: 120px;
+
+                background-color: #2f7d6d;
+
+                border-radius: 90px;
+
+                animation-name: moveBox;
+                animation-duration: 5s;
+                animation-iteration-count: infinite;
+                animation-direction: alternate;
+                animation-timing-function: ease-out;
+            }
+
+
+
+            @keyframes moveBox{
+
+                from{
+
+                    transform: translateX(-150px) rotate(0deg);
+                }
+
+                to{
+
+                    transform: translateX(150px) rotate(360deg);
+                }
+
+            }
+
+    
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>

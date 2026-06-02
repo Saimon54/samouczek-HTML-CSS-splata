@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="CSS, Selektory CSS">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Selektory w CSS</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Selektory w CSS</h1>
+
+            <p>
+                Selektory w CSS służą do wybierania elementów HTML, które mają zostać ostylowane. 
+                Dzięki nim możliwe jest określanie wyglądu konkretnych znaczników, klas, identyfikatorów lub grup elementów na stronie internetowej.
+            </p>
+
+        </div>
+
+<div class="section-mid">
+
+    <div class="tag-description">
+
+        <h2>Selektor typu</h2>
+
+        <p>
+            Selektor typu wybiera wszystkie elementy określonego znacznika HTML, np. wszystkie akapity lub nagłówki znajdujące się na stronie.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor uniwersalny</h2>
+
+        <p>
+            Selektor uniwersalny oznaczany symbolem * wybiera wszystkie elementy znajdujące się w dokumencie HTML.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor potomka</h2>
+
+        <p>
+            Selektor potomka wybiera elementy znajdujące się wewnątrz innych elementów, niezależnie od poziomu ich zagnieżdżenia.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor dziecka</h2>
+
+        <p>
+            Selektor dziecka wybiera wyłącznie elementy będące bezpośrednimi dziećmi wskazanego elementu nadrzędnego.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor braci</h2>
+
+        <p>
+            Selektor braci wybiera pierwszy element znajdujący się bezpośrednio po wskazanym elemencie.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Ogólny selektor braci</h2>
+
+        <p>
+            Ogólny selektor braci wybiera wszystkie elementy znajdujące się po wskazanym elemencie i posiadające tego samego rodzica.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor ID</h2>
+
+        <p>
+            Selektor ID odnosi się do jednego unikalnego elementu posiadającego określony identyfikator. 
+            W CSS poprzedzany jest znakiem #.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Selektor klasy</h2>
+
+        <p>
+            Selektor klasy umożliwia stylowanie elementów posiadających tę samą klasę. 
+            W CSS poprzedzany jest znakiem kropki.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2><a href="pseudo_class.html">Pseudoklasy</a></h2>
+
+        <p>
+            Pseudoklasy pozwalają stylować elementy znajdujące się w określonym stanie, np. po najechaniu kursorem lub kliknięciu.
+        </p>
+
+    </div>
+
+
+
+    <div class="tag-description">
+
+        <h2>Pseudoelementy</h2>
+
+        <p>
+            Pseudoelementy umożliwiają stylowanie konkretnych fragmentów elementów, np. pierwszej litery lub pierwszej linii tekstu.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+    <div class="code-example">
+
+        <h2>Przykłady selektorów CSS</h2>
+
+    <pre>
+    /* Selektor typu */
+
+    p{
+
+        color: red;
+    }
+
+
+
+    /* Selektor uniwersalny */
+
+    *{
+
+        margin: 0;
+    }
+
+
+
+    /* Selektor potomka */
+
+    div p{
+
+        color: blue;
+    }
+
+
+
+    /* Selektor dziecka */
+
+    div > p{
+
+        font-size: 20px;
+    }
+
+
+
+    /* Selektor braci */
+
+    h2 + p{
+
+        color: green;
+    }
+
+
+
+    /* Ogólny selektor braci */
+
+    h2 ~ p{
+
+        background-color: yellow;
+    }
+
+
+
+    /* Selektor ID */
+
+    #title{
+
+        font-size: 40px;
+    }
+
+
+
+    /* Selektor klasy */
+
+    .box{
+
+        border-radius: 10px;
+    }
+
+
+
+    /* Pseudoklasy */
+
+    a:hover{
+
+        color: orange;
+    }
+
+
+
+    /* Pseudoelementy */
+
+    p::first-letter{
+
+        font-size: 30px;
+    }
+    </pre>
+
+    </div>
+
+    </section>
+
+
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html> 

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Szymon Plata">
+    <meta name="keywords" content="HTML, Input, Button">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Znaczniki input i button</title>
+
+    <link rel="stylesheet" href="../../../style/desc.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <section>
+            <img src="../../../img/logo2.png" alt="logo">
+        </section>
+
+        <nav>
+
+            <a href="../../../index.html">Strona główna</a>
+            <a href="../../maininfo/tml.html">HTML</a>
+            <a href="../../maininfo/cs.html">CSS</a>
+
+        </nav>
+
+    </header>
+
+
+
+    <section class="section-container">
+
+        <div class="section-top">
+
+            <h1>Znaczniki input i button</h1>
+
+            <p>
+                Znaczniki input oraz button należą do najważniejszych elementów <a href="../../content/tags/forms.html" id="inside-link">formularzy HTML</a>.
+                Służą do wprowadzania danych przez użytkownika oraz wykonywania określonych akcji, takich jak wysyłanie formularza czy resetowanie jego zawartości.
+                Rodzaj pola formularza zależy od wartości atrybutu type.
+            </p>
+
+        </div>
+
+
+
+        <div class="section-mid">
+
+            <div class="tag-description">
+
+                <h2>Znacznik input</h2>
+
+                <p>
+                    Input służy do tworzenia różnego rodzaju pól formularza.
+                    Jego wygląd oraz działanie zależą od wartości atrybutu type.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Znacznik button</h2>
+
+                <p>
+                    Button tworzy przycisk umożliwiający wykonywanie określonych działań.
+                    W przeciwieństwie do input może zawierać tekst, obrazki oraz inne elementy HTML.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut type</h2>
+
+                <p>
+                    Określa rodzaj pola formularza lub typ działania przycisku.
+                    Jest jednym z najważniejszych atrybutów formularzy HTML.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut name</h2>
+
+                <p>
+                    Definiuje nazwę pola formularza wykorzystywaną podczas przesyłania danych do serwera.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut value</h2>
+
+                <p>
+                    Określa domyślną wartość pola lub tekst wyświetlany na niektórych przyciskach.
+                </p>
+
+            </div>
+
+
+
+            <div class="tag-description">
+
+                <h2>Atrybut placeholder</h2>
+
+                <p>
+                    Wyświetla podpowiedź wewnątrz pola formularza do momentu wprowadzenia danych przez użytkownika.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Typy znacznika input</h2>
+
+            <table>
+
+                <tr><th>Typ</th><th>Zastosowanie</th></tr>
+
+                <tr><td>text</td><td>Pole tekstowe</td></tr>
+
+                <tr><td>password</td><td>Hasło</td></tr>
+
+                <tr><td>email</td><td>Adres e-mail</td></tr>
+
+                <tr><td>number</td><td>Liczby</td></tr>
+
+                <tr><td>tel</td><td>Numer telefonu</td></tr>
+
+                <tr><td>url</td><td>Adres URL</td></tr>
+
+                <tr><td>search</td><td>Pole wyszukiwania</td></tr>
+
+                <tr><td>date</td><td>Data</td></tr>
+
+                <tr><td>time</td><td>Godzina</td></tr>
+
+                <tr><td>datetime-local</td><td>Data i godzina</td></tr>
+
+                <tr><td>month</td><td>Miesiąc</td></tr>
+
+                <tr><td>week</td><td>Tydzień</td></tr>
+
+                <tr><td>color</td><td>Wybór koloru</td></tr>
+
+                <tr><td>range</td><td>Suwak</td></tr>
+
+                <tr><td>checkbox</td><td>Pole wyboru</td></tr>
+
+                <tr><td>radio</td><td>Przycisk opcji</td></tr>
+
+                <tr><td>file</td><td>Wybór pliku</td></tr>
+
+                <tr><td>hidden</td><td>Pole ukryte</td></tr>
+
+                <tr><td>image</td><td>Obraz jako przycisk</td></tr>
+
+                <tr><td>submit</td><td>Wysłanie formularza</td></tr>
+
+                <tr><td>reset</td><td>Reset formularza</td></tr>
+
+                <tr><td>button</td><td>Zwykły przycisk</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="table-example">
+
+            <h2>Typy znacznika button</h2>
+
+            <table>
+
+                <tr><th>Typ</th><th>Zastosowanie</th></tr>
+
+                <tr><td>button</td><td>Zwykły przycisk</td></tr>
+
+                <tr><td>submit</td><td>Wysłanie formularza</td></tr>
+
+                <tr><td>reset</td><td>Reset formularza</td></tr>
+
+            </table>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia input</h2>
+
+<pre>
+&lt;input type="text"&gt;
+
+&lt;input type="password"&gt;
+
+&lt;input type="email"&gt;
+
+&lt;input type="number"&gt;
+
+&lt;input type="checkbox"&gt;
+
+&lt;input type="radio"&gt;
+
+&lt;input type="file"&gt;
+
+&lt;input type="date"&gt;
+
+&lt;input type="color"&gt;
+</pre>
+
+        </div>
+
+
+
+        <div class="code-example">
+
+            <h2>Przykłady użycia button</h2>
+
+<pre>
+&lt;button type="button"&gt;
+
+    Kliknij
+
+&lt;/button&gt;
+
+
+
+&lt;button type="submit"&gt;
+
+    Wyślij
+
+&lt;/button&gt;
+
+
+
+&lt;button type="reset"&gt;
+
+    Resetuj
+
+&lt;/button&gt;
+</pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <p>Copyrights | Designed by Szymon Plata</p>
+
+    </footer>
+
+</body>
+</html>
